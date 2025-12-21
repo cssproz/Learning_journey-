@@ -1,59 +1,47 @@
-# Learning_journey-
-Notes and scripts from weekly learning.
-# Learning Journey — Programming & Cybersecurity
+# JavaScript Practice Log
 
-## About
-Beginner working toward strong fundamentals in JavaScript, Python, Linux, and cybersecurity concepts. Focused on consistent practice, small projects, and building a clear portfolio while preparing for BCA.
+A focused repository for learning JavaScript fundamentals through daily practice and problem-solving.
 
-## Weekly Routine
-**Sunday**
-- Logic training / small coding challenges  
-- JavaScript practice (this week: map, filter, basic functions)  
-- Python practice (loops, conditions, simple utilities)  
-- Cybersecurity lab: TryHackMe or HackTheBox module  
-- Document progress and update notes  
+## Purpose
 
-## Active Learning Modules
-### JavaScript
-- Array methods: map, filter, reduce  
-- Functions and basic data handling  
-- Small utility scripts (WIP)
+This repo exists to build real JavaScript skills by writing code every day.
+It is not a showcase project.
+It is not a notes dump.
+It is a practice log.
 
-### Python
-- Loops, conditions, basic file I/O  
-- Quick automation scripts (WIP)
+## Scope
 
-### Linux & Systems
-- Navigation (`ls`, `cd`, `pwd`, `cat`, `touch`, `mkdir`)  
-- File permissions and basic shell interaction  
-- TryHackMe “Linux Fundamentals” progression
+I am learning JavaScript basics step by step:
+- Variables and data types
+- Arithmetic operators
+- Conditional logic (if / else / switch)
+- Functions
+- Basic input and output
+- Simple problem solving
 
-### Cybersecurity
-- Intro modules from TryHackMe / HTB  
-- Basic networking fundamentals  
-- Hands-on browser-based labs
+No frameworks.
+No shortcuts.
+No copy-paste learning.
 
-## Projects
-- **JS Utilities** — small functions for data handling  
-- **Python Scripts** — simple tools (parsers, automation tasks)  
-- **Notes Repo** — organized notes from Linux, networking, and security labs  
-- **Progress Journal** — weekly documentation
+## Weekly Structure
 
-## Progress Log
-Date | What I Did | Next Step  
----|---|---  
-2025-12-06 | Started JS basics, completed first Linux room on TryHackMe | Practice more Linux navigation  
-… | … | …  
+Learning is split into weekly blocks.
 
-## Goals
-- Become confident with JS and Python basics before BCA  
-- Build a portfolio of small but complete projects  
-- Understand Linux well enough to operate smoothly  
-- Learn foundational cybersecurity concepts through hands-on labs
+Each week:
+- 5 study days
+- 60–90 minutes per day
+- One core topic per day
+- One problem minimum per session
 
-## Resources
-- TryHackMe Linux Fundamentals  
-- HackTheBox Academy basics  
-- MDN Web Docs (JavaScript)  
-- Python Docs  
-- GitHub for version control and project tracking
+## Daily Routine
+
+1. Read the concept (15–20 min)
+2. Write small test code from memory
+3. Solve one coding problem
+4. Debug without looking at solutions
+5. Commit the work with a clear message
+
+If a problem is not solved, it stays unsolved and is revisited later.
+
+## Folder Structure
+
